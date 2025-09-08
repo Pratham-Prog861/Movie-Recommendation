@@ -1,0 +1,44 @@
+[
+  {
+    "id": "basic-tutorial",
+    "config": {
+      "steps\\state-audit-cron.step.ts": {
+        "x": 120,
+        "y": -23
+      },
+      "steps\\process-food-order.step.ts": {
+        "x": 172,
+        "y": 267
+      },
+      "steps\\notification.step.ts": {
+        "x": 576,
+        "y": 141
+      },
+      "steps\\api.step.ts": {
+        "x": -185,
+        "y": 153
+      }
+    }
+  },
+  {
+    "id": "movie-moderation",
+    "config": {
+      "steps\\notify-recommendations.step.ts": {
+        "x": 1082,
+        "y": 48
+      },
+      "steps\\moderate-review.step.ts": {
+        "x": -59,
+        "y": 0
+      },
+      "steps\\generate-recommendations.step.ts": {
+        "x": 700,
+        "y": 15
+      },
+      "steps\\analyze-sentiment.step.ts": {
+        "x": 332,
+        "y": 30
+      }
+    }
+  }
+]
